@@ -7,6 +7,14 @@ Versioning: SemVer. Git tag: `v<version>`.
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-01
+
+### Added
+
+- Open Developer Tools in a separate window for local diagnostics. Press
+  F12 or Ctrl+Shift+I on Windows and Linux. On macOS, choose
+  View → Toggle Developer Tools or press Cmd+Option+I.
+
 ## [1.9.0] - 2026-10-05
 
 ### Added
