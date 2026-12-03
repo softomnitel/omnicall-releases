@@ -7,6 +7,19 @@ Versioning: SemVer. Git tag: `v<version>`.
 
 ## [Unreleased]
 
+## [1.10.1] - 2026-12-03
+
+### Changed
+
+- Account settings open on the OCP Module tab by default.
+
+### Fixed
+
+- SIP and OCP sign-in highlight missing or invalid fields before connecting.
+  Quick sign-in opens Account settings if your saved OCP profile needs details.
+- OCP sign-in keeps profiles with the same login on different proxy servers
+  separate.
+
 ## [1.10.0] - 2026-12-01
 
 ### Added
