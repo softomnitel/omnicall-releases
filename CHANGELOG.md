@@ -7,6 +7,12 @@ Versioning: SemVer. Git tag: `v<version>`.
 
 ## [Unreleased]
 
+## [1.11.1] - 2026-12-15
+
+### Fixed
+
+- Fixed a JavaScript error ("Object has been destroyed") that could appear when quitting OmniCall.
+
 ## [1.11.0] - 2026-12-15
 
 ### Added
