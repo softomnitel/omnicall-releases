@@ -7,6 +7,17 @@ Versioning: SemVer. Git tag: `v<version>`.
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-12-15
+
+### Added
+
+- In SIP-only and OCP Module sign-in, you can now trust an expired SIP server certificate for one account. Check the server with your administrator before choosing **Trust and connect**.
+- OmniCall remembers your choice on this computer for the same SIP account, server address and certificate. You can turn trust off in Account settings. A different expired certificate requires confirmation.
+
+### Fixed
+
+- If SIP registration fails while OCP is connected and authorized, you can retry without signing in to OCP again or losing your profile save preferences.
+
 ## [1.10.1] - 2026-12-03
 
 ### Changed
